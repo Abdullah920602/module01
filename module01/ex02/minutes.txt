@@ -1,0 +1,44 @@
+MINUTES - Marketing launch of the AUBE range (price, photo shoot, ad budget, influencers)
+- Date: Wednesday, December 9, 2026 (meeting recorded from 14:02)
+- Participants: Project manager (me, chair and minute-taker), Marek Nowak (sales
+  director), Sofia Reyes (designer), Leo (ad budget and influencers). Absent: Thomas Petit
+  (production).
+
+DECISIONS
+- Retail price: 79 euros for the bedside lamp (not 89). Bazar Betelgeuse positions the
+  range as entry level and 89 would be dearer than their current lamps; Marek checked the
+  margins with Thomas and 79 remains profitable.
+- Photo shoot: moved to in 14 days (Dec 23, 2026) because the photographer is not
+  available on the day first planned (in 11 days). The matt brass prototypes (ready in 9
+  days) will be available in time. Leo needs the photos within 3 weeks at the latest (Dec
+  30, 2026).
+- Ad budget: 12,000 euros (not 15,000), to be submitted to finance. Marek first approved
+  15,000 (ads on the sub ether network and inserts in the Hitchhiker's Guide to the
+  Galaxy), then lowered it so that finance will approve it. The 15,000 figure is
+  superseded.
+- Influencers: no decision taken today (see open issues).
+
+ACTIONS
+| What                                                                                  | Who                  | By when                                              |
+|---------------------------------------------------------------------------------------|----------------------|------------------------------------------------------|
+| Correct the retail price to 79 euros in the launch documents                          | Project manager (me) | Not specified (suggested: today, with these minutes) |
+| Confirm the new shoot date (in 14 days) with the photographer                         | Project manager (me) | Not specified (suggested: tomorrow)                  |
+| Write the brief for the photo shoot                                                   | Sofia                | Within a week (Dec 16, 2026)                         |
+| Redo the ad budget breakdown at 12,000 euros and send it to Marek                     | Leo                  | In 4 days (Dec 13, 2026)                             |
+| Get the 12,000 euro ad budget approved by finance                                     | Marek                | Meeting with finance in 8 days (Dec 17, 2026)        |
+| Send the influencer list with a cost estimate                                         | Leo                  | In 8 days (Dec 17, 2026)                             |
+| Produce the 3 matt brass prototypes for the shoot (Thomas was absent: to be informed) | Thomas               | In 9 days (Dec 18, 2026)                             |
+
+OPEN ISSUES
+- Finance approval: the 12,000 euro budget is not approved yet. Marek sees finance in 8
+  days; the outcome, and the plan if finance refuses, are unknown.
+- Split of the 12,000 euros: how the cut from 15,000 affects the sub ether network ads and
+  the Hitchhiker's Guide inserts is not decided (to appear in Leo's new breakdown).
+- Influencers: not decided whether to pay them or only send them lamps, nor whether their
+  cost fits in the 12,000 euros. To be decided once Leo's list with a cost estimate is
+  received and the budget is approved.
+- Studio booking: Sofia booked the studio for the original date (in 11 days) and nobody
+  was assigned to move it to the new date (in 14 days). To be checked with Sofia.
+- Photo delivery: the shoot on Dec 23 leaves one week before Leo's limit (Dec 30); the
+  photographer's delivery time has not been discussed.
+- Price of the other lamps of the range: only the bedside lamp was discussed.

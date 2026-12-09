@@ -1,0 +1,15 @@
+| Action                                                                                                            | Owner                    | Deadline                                              |
+|-------------------------------------------------------------------------------------------------------------------|--------------------------|-------------------------------------------------------|
+| Reply to Helena: reassure, firm position on quantities, propose a call, give new prototype date                   | Me (project manager)     | Today                                                 |
+| Send AUBE status update to Marek (where we are, risks, suggestion)                                                | Me (project manager)     | Today (management committee in 2 days, 9am)           |
+| Reply to Sofia and ask Helena when the packaging files are needed and if she must approve before printing         | Me (project manager)     | Today                                                 |
+| Call with Helena: firm answer on quantities (1,500 secured, 2,000 impossible, 1,800 with separate later delivery) | Me (project manager)     | Within 2 days                                         |
+| Confirm the exact date of the separate delivery of the 300 extra lamps (after launch)                             | Thomas                   | Tomorrow, before the call with Helena                 |
+| Get Helena's decision: 1,500 or 1,800 units                                                                       | Helena (chased by me)    | In 4 days                                             |
+| Confirm the final globe quantity to Aiko (otherwise the carrier slot is lost)                                     | Me (project manager)     | In 4 days                                             |
+| Confirm the 300 extra globes with Santraginus Glass (only if Helena chooses 1,800)                                | Me (project manager)     | In 4 days                                             |
+| Send the matt brass renders of the 3 lamps to Helena                                                              | Sofia                    | In 3 days                                             |
+| Produce the 3 matt brass prototypes                                                                               | Thomas                   | In 9 days                                             |
+| Adapt the AUBE packaging to the new Bazar Betelgeuse logo                                                         | Sofia                    | To be set after Helena's answer (new logo in 10 days) |
+| Deliver the 1,500 globes to the Light City site                                                                   | Kofi (Santraginus Glass) | In 21 days                                            |
+| Assemble the lamps (2 weeks) and transport them to Bazar Betelgeuse warehouses (3 days)                           | Thomas / Aiko            | Done in 38 days (launch in 42 days)                   |
